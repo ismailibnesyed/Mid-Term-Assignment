@@ -1,10 +1,16 @@
-﻿fastapi==0.104.1
-sqlalchemy==2.0.23
-pydantic==2.5.0
-passlib==1.7.4
-python-jose==3.3.0
-bcrypt==4.0.1
-pytest==7.4.3
-httpx==0.25.2
-python-multipart==0.0.6
-uvicorn==0.24.0
+﻿bcrypt==4.0.1  # Version 4.0.1 - For password hashing
+cryptography>=41.0.0  # Version 41.0.0+ - Cryptographic recipes and primitives
+fastapi>=0.104.0  # Version 0.104.0+ - Modern web framework
+psycopg2-binary>=2.9.0  # Version 2.9.0+ - PostgreSQL adapter
+PyMySQL>=1.1.0  # Version 1.1.0+ - MySQL connector
+python-jose>=3.3.0  # Version 3.3.0+ - JWT handling
+python-multipart>=0.0.6  # Version 0.0.6+ - Multipart/form-data parsing
+SQLAlchemy>=2.0.0  # Version 2.0.0+ - SQL toolkit & ORM
+uvicorn>=0.24.0  # Version 0.24.0+ - ASGI web server
+passlib>=1.7.4  # Version 1.7.4+ - Password hashing library
+pytest>=7.4.0  # Version 7.4.0+ - Testing framework
+httpx>=0.25.0  # Version 0.25.0+ - HTTP client library
+pytest-asyncio>=0.21.0  # Version 0.21.0+ - Async pytest plugin
+aiofiles>=23.2.0  # Version 23.2.0+ - Async file operations
+jinja2>=3.1.0  # Version 3.1.0+ - Template engine
+
